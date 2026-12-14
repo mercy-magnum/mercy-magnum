@@ -77,12 +77,5 @@ A mystery-driven puzzle game developed using Unity. I contributed to character d
   />
 </p>
 
-### 💭 Dev Quote
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer Quote" />
-</p>
-
----
-
-<p align="center"><i>Creating worlds beyond the ordinary. ✦</i></p>
+<p align="center"><i>✦ There's no price to Perfection, Only an End to Pursuit ✦</i></p>

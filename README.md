@@ -67,13 +67,13 @@ A mystery-driven puzzle game developed using Unity. I contributed to character d
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mercy-magnum&layout=compact&theme=tokyonight&title_color=9b8cff&hide_border=true&bg_color=00000000&langs_count=8" alt="Top Languages" />
 </p>
 
-### 📈 Contribution Graph
+### 📈 3D Contribution Graph
 
 <p align="center">
   <img
+    src="./profile-3d-contrib/profile-night-view.svg"
+    alt="3D GitHub Contribution Graph"
     width="100%"
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mercy-magnum&bg_color=00000000&color=9b8cff&line=9b8cff&point=c9d1d9&area=true&hide_border=true"
-    alt="Biswajit's GitHub Contribution Graph"
   />
 </p>
 
